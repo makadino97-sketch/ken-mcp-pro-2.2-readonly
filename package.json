@@ -1,6 +1,6 @@
 {
   "name": "ken-mcp-readonly-text",
-  "version": "2.2.0-public-preview.1",
+  "version": "2.2.0-public-preview.2",
   "description": "Restricted text-only MCP reference derived from Ken MCP 2.2",
   "type": "module",
   "engines": {

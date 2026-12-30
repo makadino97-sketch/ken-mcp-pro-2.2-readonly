@@ -2,12 +2,17 @@
 
 **Ken / Xuân Văn** · Vietnamese / English
 
-Đây là bản trích lọc tham chiếu từ các hàm xử lý văn bản thuần của Ken MCP 2.2.0, với lớp MCP STDIO giới hạn được bổ sung cho bản công khai. **Không phải bản Personal 93 công cụ, không phải bản Friends hay bản điều khiển PC.** Không có thông tin kết nối, khóa, địa chỉ máy, lịch sử hoặc cấu hình cá nhân.
+Đây là bản trích lọc tham chiếu từ các hàm xử lý văn bản thuần của Ken MCP 2.2.0, với lớp MCP STDIO giới hạn được bổ sung cho bản công khai. **Bản mở rộng public 11 công cụ. Không phải bản Personal 93 công cụ, không phải bản Friends hay bản điều khiển PC.** Không có thông tin kết nối, khóa, địa chỉ máy, lịch sử hoặc cấu hình cá nhân.
 
 ## Công cụ
 - `text_stats`: đếm ký tự, byte UTF-8, dòng trong chuỗi đầu vào.
 - `text_number`: đánh số dòng chuỗi đầu vào.
 - `text_diff`: so sánh hai chuỗi người dùng cung cấp.
+- `text_find`: tìm dòng chứa literal.
+- `text_excerpt`: trích đoạn theo số dòng.
+- `text_sha256`: băm SHA-256 văn bản.
+- `json_validate`, `json_format`, `json_outline`: kiểm tra, định dạng và mô tả JSON.
+- `csv_summary`, `csv_preview`: tóm tắt và xem trước CSV được cung cấp.
 
 Chỉ xử lý chuỗi truyền trực tiếp; không có quyền đọc/ghi tệp tùy ý, chạy lệnh, mạng, màn hình, chuột, bàn phím hoặc điều khiển hệ thống. Giới hạn 10.000 ký tự và 256 dòng mỗi chuỗi.
 
@@ -35,7 +40,7 @@ Node.js 22.18+; không cần tải thư viện ngoài. Trong thư mục repo, ch
 
 Từng client có định dạng cấu hình riêng. Chỉ các client có hỗ trợ STDIO cục bộ mới dùng trực tiếp bản này; đây không phải link MCP HTTPS để dán vào mọi AI web.
 
-5. Sau khi kết nối, thử yêu cầu: “Đếm số dòng và byte UTF-8 của văn bản: Xin chào Ken”; hoặc “So sánh hai đoạn văn do tôi cung cấp”. Danh sách chỉ gồm `text_stats`, `text_number`, `text_diff`.
+5. Sau khi kết nối, thử yêu cầu: “Đếm số dòng và byte UTF-8 của văn bản: Xin chào Ken”; hoặc “So sánh hai đoạn văn do tôi cung cấp”. Danh sách gồm 11 công cụ văn bản, JSON và CSV trên.
 
 ## Tên miền và link đăng ký
 
