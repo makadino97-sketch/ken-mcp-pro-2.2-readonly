@@ -1,0 +1,14 @@
+{
+  "name": "ken-mcp-readonly-text",
+  "version": "2.2.0-public-preview.1",
+  "description": "Restricted text-only MCP reference derived from Ken MCP 2.2",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "start": "node src/server.ts",
+    "test": "node --test test/smoke.test.mjs"
+  },
+  "license": "MIT"
+}
